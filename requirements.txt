@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+numpy
+sentence-transformers
+flask
+flask-cors
